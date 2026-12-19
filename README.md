@@ -2,7 +2,7 @@
 
 ![header](https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,45:3a1a00,100:FF6A00&height=260&section=header&text=KKS%20Suhith%20Babu&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%2B%20AI%20Engineer%20%E2%80%A2%20Backend%20Architect%20%E2%80%A2%20Builder%20of%20things%20that%20matter&descSize=15&descAlignY=60&descColor=ffffff&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&pause=1400&color=FF8C1A&center=true&vCenter=true&width=820&height=40&lines=Building+Full+Stack+%2B+AI+products+end-to-end.;AI+Engineer+Intern+%40+BitApps;Shipped+ResolveHub+%E2%80%94+multi-tenant+ITSM%2C+live+in+production.;Building+TradeIQ+%E2%80%94+AI-native+B2B+commerce.;Rebuilding+ClinicalMind+as+a+LangGraph+multi-agent+system.;FastAPI+%2B+RAG+%2B+LangChain+%2B+Docker+%E2%80%94+shipped%2C+not+theorised.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&pause=1400&color=FF8C1A&center=true&vCenter=true&width=820&height=40&lines=Building+Full+Stack+%2B+AI+products+end-to-end.;%E2%9C%94+Completed%3A+AI+Engineer+Intern+%40+BitApps+(Apr+%E2%80%93+Oct+2026);Shipped+ResolveHub+%E2%80%94+multi-tenant+ITSM%2C+live+in+production.;Building+TradeIQ+%E2%80%94+AI-native+B2B+commerce.;Rebuilding+ClinicalMind+as+a+LangGraph+multi-agent+system.;FastAPI+%2B+RAG+%2B+LangChain+%2B+Docker+%E2%80%94+shipped%2C+not+theorised.)](https://git.io/typing-svg)
 
 <p>
   <a href="https://linkedin.com/in/kocherlasuhith"><img src="https://img.shields.io/badge/LinkedIn-Connect-FF6A00?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a1a"/></a>
@@ -21,7 +21,7 @@
 ## 🧬 Model Card
 
 <div align="center">
-<sub><code>KKS-Suhith-Babu</code> · v2027 · Full Stack + AI Engineer</sub>
+<sub><code>KKS-Suhith-Babu</code> · v2027 · Full Stack + AI Engineer · <b>checkpoint: post-BitApps fine-tune</b></sub>
 </div>
 
 <br/>
@@ -36,9 +36,9 @@
 |:--|:--|
 | **Type** | Full Stack + AI Engineer, backend-leaning |
 | **Version** | 2027 · B.Tech CSE, SRM IST Trichy |
-| **Deployed at** | AI Engineer Intern @ BitApps |
+| **Fine-tuned at** | AI Engineer Intern @ BitApps · Apr → Oct 2026 ✅ |
 | **Core architecture** | `FastAPI` · `Next.js` · `LangGraph` · `PostgreSQL` · `Docker` |
-| **Open to** | Full Stack + AI roles · research collabs · hard problems |
+| **Deployment status** | 🟢 Available: open to Full Stack + AI roles |
 
 </td>
 <td width="50%" valign="top">
@@ -47,6 +47,7 @@
 
 | | |
 |:--|:--|
+| ![done](https://img.shields.io/badge/-COMPLETED-2ea043?style=flat-square&labelColor=111111) | **6-month** AI Engineer internship at BitApps |
 | ![live](https://img.shields.io/badge/-LIVE-FF6A00?style=flat-square&labelColor=111111) | **3** systems in production: ResolveHub, TrafficIQ, Smart Risk AI |
 | ![build](https://img.shields.io/badge/-IN%20TRAINING-FFA640?style=flat-square&labelColor=111111) | **TradeIQ**, an AI-native B2B commerce platform |
 | ![rebuild](https://img.shields.io/badge/-RETRAINING-8b949e?style=flat-square&labelColor=111111) | **ClinicalMind**, rebuilt as a LangGraph multi-agent system |
@@ -59,7 +60,7 @@
 
 **Primary:** Full Stack + AI roles where the backend matters and the AI has to justify itself.
 
-**Good fit for:** multi-tenant platforms, real-time pipelines, agent workflows, and anything that has to stay up when people depend on it.
+**Good fit for:** multi-tenant platforms, real-time pipelines, agent workflows, durable workflow orchestration, and anything that has to stay up when people depend on it.
 
 **Out of scope:** AI bolted onto a product so the pitch deck can say "AI-powered".
 
@@ -74,6 +75,7 @@
 
 - May over-engineer a health-check endpoint.
 - Will ask "what happens when this fails?" in the middle of a happy-path demo.
+- After six months with Temporal and Restate, now instinctively asks "but is it durable?" about everything, including lunch plans.
 - Performance degrades without a clear problem statement, and improves sharply when the problem is hard.
 
 </details>
@@ -85,10 +87,11 @@
 
 ```bibtex
 @person{suhith2027,
-  author = {KKS Suhith Babu},
-  title  = {Full Stack + AI Engineer},
-  year   = {2027},
-  note   = {Open to full stack + AI roles, research collabs, hard problems}
+  author     = {KKS Suhith Babu},
+  title      = {Full Stack + AI Engineer},
+  year       = {2027},
+  experience = {AI Engineer Intern, BitApps, Apr--Oct 2026},
+  note       = {Open to full stack + AI roles, research collabs, hard problems}
 }
 ```
 
@@ -229,7 +232,9 @@ ML-powered project risk prediction. Random Forest classifier behind FastAPI, JWT
 ---
 
 ### ⚙️ Workflow Automation Stack
-Docker-based stack from the BitApps internship: n8n workflows orchestrated through FastAPI, with Temporal and Restate for durable execution.
+Built during my **BitApps internship (Apr – Oct 2026)**: a Docker-based stack with n8n workflows orchestrated through FastAPI, and Temporal + Restate for durable execution.
+
+![status](https://img.shields.io/badge/BitApps-internship%20build-2ea043?style=flat-square)
 
 `n8n` `FastAPI` `Temporal` `Restate` `Docker`
 
@@ -261,12 +266,33 @@ Tournament-grade Chain Reaction bot on a 12×8 board using Iterative Deepening A
 
 ---
 
-## 💼 Experience
+## 💼 Training History
 
-| When | Role | What I did |
-|:--|:--|:--|
-| **Apr 2026 → Present** | AI Engineer Intern, **BitApps** | Built workflow automation and agentic AI systems (n8n, FastAPI, Temporal, Restate) |
-| **2023 → 2027** | B.Tech CSE, **SRM IST Trichy** | Full Stack, AI/ML, algorithms and systems |
+<div align="center">
+<sub>every model has a training log · here's mine</sub>
+</div>
+
+<br/>
+
+```diff
+  $ git log --oneline --graph career/
+
++ * 2026-10  ✅ checkpoint saved: AI Engineer Intern @ BitApps — COMPLETED
++ |          6 epochs (Apr → Oct 2026) · workflow automation + agentic AI
++ |          stack: n8n · FastAPI · Temporal · Restate · Docker
+  |
+! * 2026-04  🚀 fine-tuning started: joined BitApps as AI Engineer Intern
+  |
+  * 2023     🎓 pre-training begins: B.Tech CSE @ SRM IST Trichy (→ 2027)
+             full stack · AI/ML · algorithms · systems
+```
+
+| When | Role | What I did | Status |
+|:--|:--|:--|:--:|
+| **Apr 2026 → Oct 2026** | AI Engineer Intern, **BitApps** | Built workflow automation and agentic AI systems (n8n, FastAPI, Temporal, Restate) | ![completed](https://img.shields.io/badge/-completed-2ea043?style=flat-square) |
+| **2023 → 2027** | B.Tech CSE, **SRM IST Trichy** | Full Stack, AI/ML, algorithms and systems | ![ongoing](https://img.shields.io/badge/-in%20progress-FF6A00?style=flat-square) |
+
+> **Next checkpoint:** 🔍 *searching for the next hard problem.* Full Stack + AI roles welcome.
 
 ---
 
