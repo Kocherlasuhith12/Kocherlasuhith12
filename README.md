@@ -1,24 +1,30 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,45:3a1a00,100:FF6A00&height=260&section=header&text=KKS%20Suhith%20Babu&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%2B%20AI%20Engineer%20%E2%80%A2%20Backend%20Architect%20%E2%80%A2%20Builder%20of%20things%20that%20matter&descSize=15&descAlignY=60&descColor=ffffff&animation=fadeIn)
+❄️ &nbsp; ✨ &nbsp; 🎄 &nbsp; ⭐ &nbsp; 🎁 &nbsp; 🔔 &nbsp; 🦌 &nbsp; 🎅 &nbsp; 🦌 &nbsp; 🔔 &nbsp; 🎁 &nbsp; ⭐ &nbsp; 🎄 &nbsp; ✨ &nbsp; ❄️
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&pause=1400&color=FF8C1A&center=true&vCenter=true&width=820&height=40&lines=Building+Full+Stack+%2B+AI+products+end-to-end.;%E2%9C%94+Completed%3A+AI+Engineer+Intern+%40+BitApps+(Apr+%E2%80%93+Oct+2026);Shipped+ResolveHub+%E2%80%94+multi-tenant+ITSM%2C+live+in+production.;Building+TradeIQ+%E2%80%94+AI-native+B2B+commerce.;Rebuilding+ClinicalMind+as+a+LangGraph+multi-agent+system.;FastAPI+%2B+RAG+%2B+LangChain+%2B+Docker+%E2%80%94+shipped%2C+not+theorised.)](https://git.io/typing-svg)
+![header](https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,45:0B3D1F,100:C41E3A&height=260&section=header&text=KKS%20Suhith%20Babu&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=%F0%9F%8E%84%20Full%20Stack%20%2B%20AI%20Engineer%20%E2%80%A2%20Backend%20Architect%20%E2%80%A2%20Shipping%20gifts%20all%20year%20round%20%F0%9F%8E%81&descSize=15&descAlignY=60&descColor=ffffff&animation=fadeIn)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&pause=1400&color=FFD700&center=true&vCenter=true&width=820&height=40&lines=Ho+Ho+Ho!+Merry+Christmas+%26+Happy+2027!;Building+Full+Stack+%2B+AI+products+end-to-end.;%E2%9C%94+Completed%3A+AI+Engineer+Intern+%40+BitApps+(Apr+%E2%80%93+Oct+2026);Shipped+ResolveHub+%E2%80%94+multi-tenant+ITSM%2C+live+in+production.;Building+TradeIQ+%E2%80%94+AI-native+B2B+commerce.;Rebuilding+ClinicalMind+as+a+LangGraph+multi-agent+system.;FastAPI+%2B+RAG+%2B+LangChain+%2B+Docker+%E2%80%94+shipped%2C+not+theorised.;Santa+ships+once+a+year.+I+ship+every+week.)](https://git.io/typing-svg)
 
 <p>
-  <a href="https://linkedin.com/in/kocherlasuhith"><img src="https://img.shields.io/badge/LinkedIn-Connect-FF6A00?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a1a"/></a>
-  <a href="https://leetcode.com/u/kocherlasravan12/"><img src="https://img.shields.io/badge/LeetCode-Solver-FF6A00?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=1a1a1a"/></a>
-  <a href="https://www.hackerrank.com/profile/kocherlasravan"><img src="https://img.shields.io/badge/HackerRank-Profile-FF6A00?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=1a1a1a"/></a>
-  <a href="https://codolio.com/profile/Sravan26"><img src="https://img.shields.io/badge/Codolio-Portfolio-FF6A00?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=1a1a1a"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Kocherlasuhith12&color=FF6A00&style=for-the-badge&label=PROFILE+VIEWS"/>
+  <a href="https://linkedin.com/in/kocherlasuhith"><img src="https://img.shields.io/badge/LinkedIn-Connect-C41E3A?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B3D1F"/></a>
+  <a href="https://leetcode.com/u/kocherlasravan12/"><img src="https://img.shields.io/badge/LeetCode-Solver-C41E3A?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0B3D1F"/></a>
+  <a href="https://www.hackerrank.com/profile/kocherlasravan"><img src="https://img.shields.io/badge/HackerRank-Profile-C41E3A?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=0B3D1F"/></a>
+  <a href="https://codolio.com/profile/Sravan26"><img src="https://img.shields.io/badge/Codolio-Portfolio-C41E3A?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=0B3D1F"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Kocherlasuhith12&color=C41E3A&style=for-the-badge&label=PROFILE+VIEWS"/>
 </p>
 
 > **I don't build demos. I build full-stack systems people actually depend on, powered by AI where it earns its place.**
+
+![Merry Christmas](https://img.shields.io/badge/%F0%9F%8E%84-Merry%20Christmas%202026-C41E3A?style=for-the-badge&labelColor=0B3D1F)
+![Nice list](https://img.shields.io/badge/%F0%9F%8E%85%20Santa's%20list-NICE%20(prod%20never%20went%20down)-1F883D?style=for-the-badge&labelColor=C41E3A)
+![New Year](https://img.shields.io/badge/%E2%9C%A8-Hello%202027-D4AF37?style=for-the-badge&labelColor=0B3D1F)
 
 </div>
 
 ---
 
-## 🧬 Model Card
+## 🎅 Model Card
 
 <div align="center">
 <sub><code>KKS-Suhith-Babu</code> · v2027 · Full Stack + AI Engineer · <b>checkpoint: post-BitApps fine-tune</b></sub>
@@ -47,10 +53,10 @@
 
 | | |
 |:--|:--|
-| ![done](https://img.shields.io/badge/-COMPLETED-2ea043?style=flat-square&labelColor=111111) | **6-month** AI Engineer internship at BitApps |
-| ![live](https://img.shields.io/badge/-LIVE-FF6A00?style=flat-square&labelColor=111111) | **3** systems in production: ResolveHub, TrafficIQ, Smart Risk AI |
-| ![build](https://img.shields.io/badge/-IN%20TRAINING-FFA640?style=flat-square&labelColor=111111) | **TradeIQ**, an AI-native B2B commerce platform |
-| ![rebuild](https://img.shields.io/badge/-RETRAINING-8b949e?style=flat-square&labelColor=111111) | **ClinicalMind**, rebuilt as a LangGraph multi-agent system |
+| ![done](https://img.shields.io/badge/-COMPLETED-2ea043?style=flat-square&labelColor=0B3D1F) | **6-month** AI Engineer internship at BitApps |
+| ![live](https://img.shields.io/badge/-LIVE-C41E3A?style=flat-square&labelColor=0B3D1F) | **3** systems in production: ResolveHub, TrafficIQ, Smart Risk AI |
+| ![build](https://img.shields.io/badge/-IN%20TRAINING-D4AF37?style=flat-square&labelColor=0B3D1F) | **TradeIQ**, an AI-native B2B commerce platform |
+| ![rebuild](https://img.shields.io/badge/-RETRAINING-8b949e?style=flat-square&labelColor=0B3D1F) | **ClinicalMind**, rebuilt as a LangGraph multi-agent system |
 
 </td>
 </tr>
@@ -76,6 +82,7 @@
 - May over-engineer a health-check endpoint.
 - Will ask "what happens when this fails?" in the middle of a happy-path demo.
 - After six months with Temporal and Restate, now instinctively asks "but is it durable?" about everything, including lunch plans.
+- Treats Christmas lights as a distributed system: when one bulb fails, starts writing a postmortem.
 - Performance degrades without a clear problem statement, and improves sharply when the problem is hard.
 
 </details>
@@ -99,7 +106,29 @@
 
 ---
 
-## 🛠️ Technologies I Build With
+## 🎄 The Stack Tree
+
+<div align="center">
+<sub>decorated with everything I ship to production</sub>
+</div>
+
+```text
+                   ★
+                  / \
+               /FastAPI\
+             / LangGraph \
+           / PostgreSQL RAG \
+          / Redis  •  Docker \
+        / Next.js • TypeScript \
+      / Temporal • Celery • n8n \
+     /__pgvector___Stripe___MCP__\
+                  |||
+    ~ deployed with love, not hope ~
+```
+
+---
+
+## 🎁 Technologies I Build With <sub>· the workshop toolbox</sub>
 
 <div align="center">
 <table>
@@ -132,7 +161,7 @@
 </tr>
 <tr>
 <td align="center" width="14%"><img src="https://cdn.simpleicons.org/langchain/1C9C8C" width="48" height="48" alt="LangChain"/><br/><sub>LangChain</sub></td>
-<td align="center" width="14%"><img src="https://cdn.simpleicons.org/langgraph/FF6A00" width="48" height="48" alt="LangGraph"/><br/><sub>LangGraph</sub></td>
+<td align="center" width="14%"><img src="https://cdn.simpleicons.org/langgraph/C41E3A" width="48" height="48" alt="LangGraph"/><br/><sub>LangGraph</sub></td>
 <td align="center" width="14%"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="48" height="48" alt="Gemini"/><br/><sub>Gemini</sub></td>
 <td align="center" width="14%"><img src="https://cdn.simpleicons.org/modelcontextprotocol/AAAAAA" width="48" height="48" alt="MCP"/><br/><sub>MCP</sub></td>
 <td align="center" width="14%"><img src="https://cdn.simpleicons.org/n8n/EA4B71" width="48" height="48" alt="n8n"/><br/><sub>n8n</sub></td>
@@ -162,7 +191,7 @@
 
 ---
 
-## 🚀 Flagship Builds
+## 🎄 Flagship Builds <sub>· the big gifts under the tree</sub>
 
 <table>
 <tr>
@@ -171,7 +200,7 @@
 ### 🛡️ ResolveHub
 Multi-tenant enterprise ITSM platform: service desk, incident, problem, change, asset and knowledge management with AI triage and real-time SLA enforcement. Tenant isolation via Postgres Row-Level Security, SLA timers on Temporal, billing on Stripe.
 
-![status](https://img.shields.io/badge/status-live%20in%20production-FF6A00?style=flat-square)
+![status](https://img.shields.io/badge/status-live%20in%20production-C41E3A?style=flat-square)
 
 [**Live App**](https://resolvehub-frontend-suhith.onrender.com) · [**API Docs**](https://resolvehub-api-suhith.onrender.com/docs) · [**Source**](https://github.com/Kocherlasuhith12/resolve-hub)
 
@@ -183,7 +212,7 @@ Multi-tenant enterprise ITSM platform: service desk, incident, problem, change, 
 ### 🏥 ClinicalMind
 AI diagnostic co-pilot for rural healthcare workers in India: voice via Whisper, image analysis via GPT-4o Vision, RAG over Pinecone. Multilingual (Tamil, Hindi, English). Being rebuilt as a **LangGraph multi-agent system** with agents for triage, self-correcting retrieval, diagnosis, critique and an emergency fast-path.
 
-![status](https://img.shields.io/badge/status-active%20rebuild-FFA640?style=flat-square)
+![status](https://img.shields.io/badge/status-active%20rebuild-D4AF37?style=flat-square)
 
 [**Source**](https://github.com/Kocherlasuhith12/Clinical-mind)
 
@@ -205,7 +234,7 @@ Intelligent B2B commerce platform combining full-stack e-commerce with AI-driven
 
 ---
 
-## 🧪 More Projects
+## 🧦 More Projects <sub>· stocking stuffers</sub>
 
 <table>
 <tr>
@@ -214,7 +243,7 @@ Intelligent B2B commerce platform combining full-stack e-commerce with AI-driven
 ### 🚦 TrafficIQ
 Real-time adaptive AI traffic management: YOLO vehicle/pedestrian detection driving signal optimization and emergency-vehicle priority, multi-junction live dashboard, GRU traffic forecasting and incident detection.
 
-![status](https://img.shields.io/badge/status-deployed-FF6A00?style=flat-square)
+![status](https://img.shields.io/badge/status-deployed-C41E3A?style=flat-square)
 [**Live**](https://trafficiq-frontend.onrender.com) · [**Source**](https://github.com/Kocherlasuhith12/TrafficIQ-Smart_Traffic_Management_System)
 
 `YOLO` `FastAPI` `React` `Redis` `GRU` `OpenCV`
@@ -224,7 +253,7 @@ Real-time adaptive AI traffic management: YOLO vehicle/pedestrian detection driv
 ### 📊 Smart Risk AI
 ML-powered project risk prediction. Random Forest classifier behind FastAPI, JWT auth, full React dashboard.
 
-![status](https://img.shields.io/badge/status-deployed-FF6A00?style=flat-square)
+![status](https://img.shields.io/badge/status-deployed-C41E3A?style=flat-square)
 [**Live**](https://smart-risk-ai2-git-main-kocherlasravan-gmailcoms-projects.vercel.app)
 
 `Python` `XGBoost` `FastAPI` `React` `JWT`
@@ -266,7 +295,7 @@ Tournament-grade Chain Reaction bot on a 12×8 board using Iterative Deepening A
 
 ---
 
-## 💼 Training History
+## 🦌 Training History
 
 <div align="center">
 <sub>every model has a training log · here's mine</sub>
@@ -276,6 +305,9 @@ Tournament-grade Chain Reaction bot on a 12×8 board using Iterative Deepening A
 
 ```diff
   $ git log --oneline --graph career/
+
++ * 2026-12  🎄 holiday release: Merry Christmas! next checkpoint loading for 2027
++ |
 
 + * 2026-10  ✅ checkpoint saved: AI Engineer Intern @ BitApps — COMPLETED
 + |          6 epochs (Apr → Oct 2026) · workflow automation + agentic AI
@@ -290,76 +322,83 @@ Tournament-grade Chain Reaction bot on a 12×8 board using Iterative Deepening A
 | When | Role | What I did | Status |
 |:--|:--|:--|:--:|
 | **Apr 2026 → Oct 2026** | AI Engineer Intern, **BitApps** | Built workflow automation and agentic AI systems (n8n, FastAPI, Temporal, Restate) | ![completed](https://img.shields.io/badge/-completed-2ea043?style=flat-square) |
-| **2023 → 2027** | B.Tech CSE, **SRM IST Trichy** | Full Stack, AI/ML, algorithms and systems | ![ongoing](https://img.shields.io/badge/-in%20progress-FF6A00?style=flat-square) |
+| **2023 → 2027** | B.Tech CSE, **SRM IST Trichy** | Full Stack, AI/ML, algorithms and systems | ![ongoing](https://img.shields.io/badge/-in%20progress-C41E3A?style=flat-square) |
 
 > **Next checkpoint:** 🔍 *searching for the next hard problem.* Full Stack + AI roles welcome.
 
 ---
 
-## 🎓 Certifications & Training
+## ⭐ Certifications & Training <sub>· ornaments collected</sub>
 
 <div align="center">
 
-![IBM](https://img.shields.io/badge/IBM%20SkillsBuild-Getting%20Started%20with%20AI-0d1117?style=for-the-badge&logo=ibm&logoColor=FF8C1A)
-![Coursera](https://img.shields.io/badge/Coursera-PyTorch%20Image%20Segmentation-0d1117?style=for-the-badge&logo=coursera&logoColor=FF8C1A)
-![Coursera](https://img.shields.io/badge/Univ.%20of%20London-Algorithms%20%26%20Flowcharts-0d1117?style=for-the-badge&logo=coursera&logoColor=FF8C1A)
-![HackerRank](https://img.shields.io/badge/HackerRank-Problem%20Solving%20(Intermediate)-0d1117?style=for-the-badge&logo=hackerrank&logoColor=FF8C1A)
-![IIT Patna](https://img.shields.io/badge/IIT%20Patna-Critical%20Mass%20AI%20Bot%20Challenge-0d1117?style=for-the-badge&logoColor=FF8C1A)
-![MongoDB](https://img.shields.io/badge/MongoDB-12%20Micro--Certifications-0d1117?style=for-the-badge&logo=mongodb&logoColor=FF8C1A)
-![ServiceNow](https://img.shields.io/badge/ServiceNow-Micro--Certification-0d1117?style=for-the-badge&logo=servicenow&logoColor=FF8C1A)
-![Six Sigma](https://img.shields.io/badge/Anexas%20Europe-Lean%20Six%20Sigma%20Yellow%20Belt-0d1117?style=for-the-badge&logoColor=FF8C1A)
+![IBM](https://img.shields.io/badge/IBM%20SkillsBuild-Getting%20Started%20with%20AI-0d1117?style=for-the-badge&logo=ibm&logoColor=FFD700)
+![Coursera](https://img.shields.io/badge/Coursera-PyTorch%20Image%20Segmentation-0d1117?style=for-the-badge&logo=coursera&logoColor=FFD700)
+![Coursera](https://img.shields.io/badge/Univ.%20of%20London-Algorithms%20%26%20Flowcharts-0d1117?style=for-the-badge&logo=coursera&logoColor=FFD700)
+![HackerRank](https://img.shields.io/badge/HackerRank-Problem%20Solving%20(Intermediate)-0d1117?style=for-the-badge&logo=hackerrank&logoColor=FFD700)
+![IIT Patna](https://img.shields.io/badge/IIT%20Patna-Critical%20Mass%20AI%20Bot%20Challenge-0d1117?style=for-the-badge&logoColor=FFD700)
+![MongoDB](https://img.shields.io/badge/MongoDB-12%20Micro--Certifications-0d1117?style=for-the-badge&logo=mongodb&logoColor=FFD700)
+![ServiceNow](https://img.shields.io/badge/ServiceNow-Micro--Certification-0d1117?style=for-the-badge&logo=servicenow&logoColor=FFD700)
+![Six Sigma](https://img.shields.io/badge/Anexas%20Europe-Lean%20Six%20Sigma%20Yellow%20Belt-0d1117?style=for-the-badge&logoColor=FFD700)
 
 </div>
 
 ---
 
-## 📊 GitHub Analytics
+## ❄️ GitHub Analytics <sub>· this year's snowfall</sub>
 
 <div align="center">
 
-<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Kocherlasuhith12&theme=transparent&hide_border=true&ring=FF6A00&fire=FF6A00&currStreakNum=ffffff&currStreakLabel=FF8C1A&sideLabels=999999&dates=666666&sideNums=eeeeee&stroke=222222&timezone=Asia%2FKolkata" width="49%" />
-<img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Kocherlasuhith12&show_icons=true&theme=transparent&hide_border=true&title_color=FF8C1A&icon_color=FF6A00&text_color=ffffff&rank_icon=github&hide=stars&cache_seconds=86400" width="47%" />
+<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Kocherlasuhith12&theme=transparent&hide_border=true&ring=C41E3A&fire=C41E3A&currStreakNum=ffffff&currStreakLabel=FFD700&sideLabels=999999&dates=666666&sideNums=eeeeee&stroke=0B3D1F&timezone=Asia%2FKolkata" width="49%" />
+<img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Kocherlasuhith12&show_icons=true&theme=transparent&hide_border=true&title_color=FFD700&icon_color=C41E3A&text_color=ffffff&rank_icon=github&hide=stars&cache_seconds=86400" width="47%" />
 
 <br/><br/>
 
-<img alt="Contribution calendar" src="https://ghchart.rshah.org/FF6A00/Kocherlasuhith12" width="96%" />
+<img alt="Contribution calendar" src="https://ghchart.rshah.org/C41E3A/Kocherlasuhith12" width="96%" />
 
 <br/><br/>
 
-<img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kocherlasuhith12&layout=compact&theme=transparent&hide_border=true&title_color=FF8C1A&text_color=ffffff&langs_count=6&hide=javascript,html,css&cache_seconds=86400" width="50%" />
+<img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kocherlasuhith12&layout=compact&theme=transparent&hide_border=true&title_color=FFD700&text_color=ffffff&langs_count=6&hide=javascript,html,css&cache_seconds=86400" width="50%" />
 
 </div>
 
 ---
 
-## 🧩 Problem Solving
+## 🔔 Problem Solving
 
 <div align="center">
 
 <a href="https://leetcode.com/u/kocherlasravan12/">
-  <img src="https://leetcard.jacoblin.cool/kocherlasravan12?theme=dark&font=JetBrains+Mono&ext=heatmap&border=0&radius=4&bgcolor=0d1117&border_color=FF6A00" height="175"/>
+  <img src="https://leetcard.jacoblin.cool/kocherlasravan12?theme=dark&font=JetBrains+Mono&ext=heatmap&border=0&radius=4&bgcolor=0d1117&border_color=C41E3A" height="175"/>
 </a>
 
 <br/><br/>
 
-![GitHub Followers](https://img.shields.io/github/followers/Kocherlasuhith12?label=GitHub%20Followers&style=for-the-badge&color=FF6A00&labelColor=111111&logo=github&logoColor=white)
-![GitHub Stars](https://img.shields.io/github/stars/Kocherlasuhith12?label=Total%20Stars&style=for-the-badge&color=FF6A00&labelColor=111111&logo=github&logoColor=white&affiliations=OWNER)
+![GitHub Followers](https://img.shields.io/github/followers/Kocherlasuhith12?label=GitHub%20Followers&style=for-the-badge&color=C41E3A&labelColor=0B3D1F&logo=github&logoColor=white)
+![GitHub Stars](https://img.shields.io/github/stars/Kocherlasuhith12?label=Total%20Stars&style=for-the-badge&color=C41E3A&labelColor=0B3D1F&logo=github&logoColor=white&affiliations=OWNER)
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
+## 💌 Let's Connect <sub>· letters to the North Pole welcome</sub>
 
 <div align="center">
 
 > **Open to:** Full Stack + AI engineering roles · research collabs · projects worth building · problems nobody's solved cleanly yet.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-KKS_Suhith_Babu-111111?style=for-the-badge&logo=linkedin&logoColor=FF8C1A)](https://linkedin.com/in/kocherlasuhith)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Grinding_DSA-111111?style=for-the-badge&logo=leetcode&logoColor=FF8C1A)](https://leetcode.com/u/kocherlasravan12/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-Problem_Solver-111111?style=for-the-badge&logo=hackerrank&logoColor=FF8C1A)](https://www.hackerrank.com/profile/kocherlasravan)
-[![Codolio](https://img.shields.io/badge/Codolio-Dev_Portfolio-111111?style=for-the-badge&logo=code&logoColor=FF8C1A)](https://codolio.com/profile/Sravan26)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-KKS_Suhith_Babu-0B3D1F?style=for-the-badge&logo=linkedin&logoColor=FFD700)](https://linkedin.com/in/kocherlasuhith)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Grinding_DSA-0B3D1F?style=for-the-badge&logo=leetcode&logoColor=FFD700)](https://leetcode.com/u/kocherlasravan12/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-Problem_Solver-0B3D1F?style=for-the-badge&logo=hackerrank&logoColor=FFD700)](https://www.hackerrank.com/profile/kocherlasravan)
+[![Codolio](https://img.shields.io/badge/Codolio-Dev_Portfolio-0B3D1F?style=for-the-badge&logo=code&logoColor=FFD700)](https://codolio.com/profile/Sravan26)
 
 </div>
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:FF6A00,55:3a1a00,100:0d1117&height=120&section=footer)
+<div align="center">
+
+### 🎄 Merry Christmas & a bug-free New Year! 🎁
+<sub>may your builds be green and your pagers be quiet ❄️</sub>
+
+</div>
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:C41E3A,50:0B3D1F,100:0d1117&height=140&section=footer&text=Happy%20Holidays%20%E2%9D%84&fontSize=24&fontColor=FFD700&fontAlignY=72)
