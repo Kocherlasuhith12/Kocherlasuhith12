@@ -1,7 +1,7 @@
 <div align="center">
 
 ❄️ &nbsp; ✨ &nbsp; 🎄 &nbsp; ⭐ &nbsp; 🎁 &nbsp; 🔔 &nbsp; 🦌 &nbsp; 🎅 &nbsp; 🦌 &nbsp; 🔔 &nbsp; 🎁 &nbsp; ⭐ &nbsp; 🎄 &nbsp; ✨ &nbsp; ❄️
-
+ 
 ![header](https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,45:0B3D1F,100:C41E3A&height=260&section=header&text=KKS%20Suhith%20Babu&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=%F0%9F%8E%84%20Full%20Stack%20%2B%20AI%20Engineer%20%E2%80%A2%20Backend%20Architect%20%E2%80%A2%20Shipping%20gifts%20all%20year%20round%20%F0%9F%8E%81&descSize=15&descAlignY=60&descColor=ffffff&animation=fadeIn)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&pause=1400&color=FFD700&center=true&vCenter=true&width=820&height=40&lines=Ho+Ho+Ho!+Merry+Christmas+%26+Happy+2027!;Building+Full+Stack+%2B+AI+products+end-to-end.;%E2%9C%94+Completed%3A+AI+Engineer+Intern+%40+BitApps+(Apr+%E2%80%93+Oct+2026);Shipped+ResolveHub+%E2%80%94+multi-tenant+ITSM%2C+live+in+production.;Building+TradeIQ+%E2%80%94+AI-native+B2B+commerce.;Rebuilding+ClinicalMind+as+a+LangGraph+multi-agent+system.;FastAPI+%2B+RAG+%2B+LangChain+%2B+Docker+%E2%80%94+shipped%2C+not+theorised.;Santa+ships+once+a+year.+I+ship+every+week.)](https://git.io/typing-svg)
