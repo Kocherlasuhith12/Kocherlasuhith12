@@ -1,24 +1,24 @@
 <div align="center">
 
-🎆 &nbsp; ✨ &nbsp; 🥂 &nbsp; 🎇 &nbsp; 🕛 &nbsp; 🎉 &nbsp; **2 0 2 7** &nbsp; 🎉 &nbsp; 🕛 &nbsp; 🎇 &nbsp; 🥂 &nbsp; ✨ &nbsp; 🎆
+🖤 &nbsp; ❤️ &nbsp; 🧡 &nbsp; 🤍 &nbsp; 🔥 &nbsp; 🎆 &nbsp; **2 0 2 7** &nbsp; 🎆 &nbsp; 🔥 &nbsp; 🤍 &nbsp; 🧡 &nbsp; ❤️ &nbsp; 🖤
 
-![header](https://capsule-render.vercel.app/api?type=venom&color=0:0B1026,50:2D1B69,100:D4AF37&height=260&section=header&text=KKS%20Suhith%20Babu&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=%F0%9F%8E%86%20Happy%20New%20Year%202027%20%E2%80%A2%20Full%20Stack%20%2B%20AI%20Engineer%20%E2%80%A2%20Backend%20Architect%20%F0%9F%A5%82&descSize=16&descAlignY=60&descColor=FFD700&animation=twinkling)
+![header](https://capsule-render.vercel.app/api?type=venom&color=0:0D0D0D,50:C1121F,100:FF7A00&height=260&section=header&text=KKS%20Suhith%20Babu&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=%F0%9F%8E%86%20Happy%20New%20Year%202027%20%E2%80%A2%20Full%20Stack%20%2B%20AI%20Engineer%20%E2%80%A2%20Backend%20Architect%20%F0%9F%A5%82&descSize=16&descAlignY=60&descColor=FFFFFF&animation=twinkling)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&pause=1400&color=FFD700&center=true&vCenter=true&width=820&height=40&lines=3...+2...+1...+%F0%9F%8E%86+HAPPY+NEW+YEAR+2027!;%24+2026+exited+with+code+0.+Booting+2027...;%E2%9C%94+Completed%3A+AI+Engineer+Intern+%40+BitApps+(Apr+%E2%80%93+Oct+2026);Shipped+ResolveHub+%E2%80%94+multi-tenant+ITSM%2C+live+in+production.;Building+TradeIQ+%E2%80%94+AI-native+B2B+commerce.;Rebuilding+ClinicalMind+as+a+LangGraph+multi-agent+system.;Resolution+%231%3A+fewer+demos%2C+more+production.;New+year%2C+same+rule%3A+ship+it%2C+don%27t+theorise+it.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&pause=1400&color=FF7A00&center=true&vCenter=true&width=820&height=40&lines=3...+2...+1...+%F0%9F%8E%86+HAPPY+NEW+YEAR+2027!;%24+2026+exited+with+code+0.+Booting+2027...;%E2%9C%94+Completed%3A+AI+Engineer+Intern+%40+BitApps+(Apr+%E2%80%93+Oct+2026);Shipped+ResolveHub+%E2%80%94+multi-tenant+ITSM%2C+live+in+production.;Building+TradeIQ+%E2%80%94+AI-native+B2B+commerce.;Rebuilding+ClinicalMind+as+a+LangGraph+multi-agent+system.;Resolution+%231%3A+fewer+demos%2C+more+production.;New+year%2C+same+rule%3A+ship+it%2C+don%27t+theorise+it.)](https://git.io/typing-svg)
 
 <p>
-  <a href="https://linkedin.com/in/kocherlasuhith"><img src="https://img.shields.io/badge/LinkedIn-Connect-D4AF37?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2D1B69"/></a>
-  <a href="https://leetcode.com/u/kocherlasravan12/"><img src="https://img.shields.io/badge/LeetCode-Solver-D4AF37?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=2D1B69"/></a>
-  <a href="https://www.hackerrank.com/profile/kocherlasravan"><img src="https://img.shields.io/badge/HackerRank-Profile-D4AF37?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=2D1B69"/></a>
-  <a href="https://codolio.com/profile/Sravan26"><img src="https://img.shields.io/badge/Codolio-Portfolio-D4AF37?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=2D1B69"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Kocherlasuhith12&color=D4AF37&style=for-the-badge&label=PROFILE+VIEWS"/>
+  <a href="https://linkedin.com/in/kocherlasuhith"><img src="https://img.shields.io/badge/LinkedIn-Connect-E63946?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0D0D"/></a>
+  <a href="https://leetcode.com/u/kocherlasravan12/"><img src="https://img.shields.io/badge/LeetCode-Solver-E63946?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0D0D0D"/></a>
+  <a href="https://www.hackerrank.com/profile/kocherlasravan"><img src="https://img.shields.io/badge/HackerRank-Profile-E63946?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=0D0D0D"/></a>
+  <a href="https://codolio.com/profile/Sravan26"><img src="https://img.shields.io/badge/Codolio-Portfolio-E63946?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=0D0D0D"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Kocherlasuhith12&color=E63946&style=for-the-badge&label=PROFILE+VIEWS"/>
 </p>
 
 > **I don't build demos. I build full-stack systems people actually depend on, powered by AI where it earns its place.**
 
-![New Year](https://img.shields.io/badge/%F0%9F%8E%86-Happy%20New%20Year%202027-D4AF37?style=for-the-badge&labelColor=2D1B69)
-![2026](https://img.shields.io/badge/2026-exited%20with%20code%200-2ea043?style=for-the-badge&labelColor=0B1026)
-![2027](https://img.shields.io/badge/2027-loading%E2%80%A6%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91-9D4EDD?style=for-the-badge&labelColor=0B1026)
+![New Year](https://img.shields.io/badge/%F0%9F%8E%86-Happy%20New%20Year%202027-E63946?style=for-the-badge&labelColor=0D0D0D)
+![2026](https://img.shields.io/badge/2026-exited%20with%20code%200-FF7A00?style=for-the-badge&labelColor=0D0D0D)
+![2027](https://img.shields.io/badge/2027-loading%E2%80%A6%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91-E63946?style=for-the-badge&labelColor=0D0D0D)
 
 </div>
 
@@ -74,10 +74,10 @@ $ git push origin v2027.0.0   # 🚀 shipped at 00:00:01
 
 | | |
 |:--|:--|
-| ![done](https://img.shields.io/badge/-COMPLETED-2ea043?style=flat-square&labelColor=0B1026) | **6-month** AI Engineer internship at BitApps |
-| ![live](https://img.shields.io/badge/-LIVE-D4AF37?style=flat-square&labelColor=0B1026) | **3** systems in production: ResolveHub, TrafficIQ, Smart Risk AI |
-| ![build](https://img.shields.io/badge/-IN%20TRAINING-9D4EDD?style=flat-square&labelColor=0B1026) | **TradeIQ**, an AI-native B2B commerce platform |
-| ![rebuild](https://img.shields.io/badge/-RETRAINING-8b949e?style=flat-square&labelColor=0B1026) | **ClinicalMind**, rebuilt as a LangGraph multi-agent system |
+| ![done](https://img.shields.io/badge/-COMPLETED-FF7A00?style=flat-square&labelColor=0D0D0D) | **6-month** AI Engineer internship at BitApps |
+| ![live](https://img.shields.io/badge/-LIVE-E63946?style=flat-square&labelColor=0D0D0D) | **3** systems in production: ResolveHub, TrafficIQ, Smart Risk AI |
+| ![build](https://img.shields.io/badge/-IN%20TRAINING-FFFFFF?style=flat-square&labelColor=0D0D0D) | **TradeIQ**, an AI-native B2B commerce platform |
+| ![rebuild](https://img.shields.io/badge/-RETRAINING-8b949e?style=flat-square&labelColor=0D0D0D) | **ClinicalMind**, rebuilt as a LangGraph multi-agent system |
 
 </td>
 </tr>
@@ -228,7 +228,7 @@ $ git push origin v2027.0.0   # 🚀 shipped at 00:00:01
 </tr>
 <tr>
 <td align="center" width="14%"><img src="https://cdn.simpleicons.org/langchain/1C9C8C" width="48" height="48" alt="LangChain"/><br/><sub>LangChain</sub></td>
-<td align="center" width="14%"><img src="https://cdn.simpleicons.org/langgraph/9D4EDD" width="48" height="48" alt="LangGraph"/><br/><sub>LangGraph</sub></td>
+<td align="center" width="14%"><img src="https://cdn.simpleicons.org/langgraph/FF7A00" width="48" height="48" alt="LangGraph"/><br/><sub>LangGraph</sub></td>
 <td align="center" width="14%"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="48" height="48" alt="Gemini"/><br/><sub>Gemini</sub></td>
 <td align="center" width="14%"><img src="https://cdn.simpleicons.org/modelcontextprotocol/AAAAAA" width="48" height="48" alt="MCP"/><br/><sub>MCP</sub></td>
 <td align="center" width="14%"><img src="https://cdn.simpleicons.org/n8n/EA4B71" width="48" height="48" alt="n8n"/><br/><sub>n8n</sub></td>
@@ -267,7 +267,7 @@ $ git push origin v2027.0.0   # 🚀 shipped at 00:00:01
 ### 🛡️ ResolveHub
 Multi-tenant enterprise ITSM platform: service desk, incident, problem, change, asset and knowledge management with AI triage and real-time SLA enforcement. Tenant isolation via Postgres Row-Level Security, SLA timers on Temporal, billing on Stripe.
 
-![status](https://img.shields.io/badge/status-live%20in%20production-D4AF37?style=flat-square)
+![status](https://img.shields.io/badge/status-live%20in%20production-E63946?style=flat-square)
 
 [**Live App**](https://resolvehub-frontend-suhith.onrender.com) · [**API Docs**](https://resolvehub-api-suhith.onrender.com/docs) · [**Source**](https://github.com/Kocherlasuhith12/resolve-hub)
 
@@ -279,7 +279,7 @@ Multi-tenant enterprise ITSM platform: service desk, incident, problem, change, 
 ### 🏥 ClinicalMind
 AI diagnostic co-pilot for rural healthcare workers in India: voice via Whisper, image analysis via GPT-4o Vision, RAG over Pinecone. Multilingual (Tamil, Hindi, English). Being rebuilt as a **LangGraph multi-agent system** with agents for triage, self-correcting retrieval, diagnosis, critique and an emergency fast-path.
 
-![status](https://img.shields.io/badge/status-active%20rebuild-9D4EDD?style=flat-square)
+![status](https://img.shields.io/badge/status-active%20rebuild-FF7A00?style=flat-square)
 
 [**Source**](https://github.com/Kocherlasuhith12/Clinical-mind)
 
@@ -310,7 +310,7 @@ Intelligent B2B commerce platform combining full-stack e-commerce with AI-driven
 ### 🚦 TrafficIQ
 Real-time adaptive AI traffic management: YOLO vehicle/pedestrian detection driving signal optimization and emergency-vehicle priority, multi-junction live dashboard, GRU traffic forecasting and incident detection.
 
-![status](https://img.shields.io/badge/status-deployed-D4AF37?style=flat-square)
+![status](https://img.shields.io/badge/status-deployed-E63946?style=flat-square)
 [**Live**](https://trafficiq-frontend.onrender.com) · [**Source**](https://github.com/Kocherlasuhith12/TrafficIQ-Smart_Traffic_Management_System)
 
 `YOLO` `FastAPI` `React` `Redis` `GRU` `OpenCV`
@@ -320,7 +320,7 @@ Real-time adaptive AI traffic management: YOLO vehicle/pedestrian detection driv
 ### 📊 Smart Risk AI
 ML-powered project risk prediction. Random Forest classifier behind FastAPI, JWT auth, full React dashboard.
 
-![status](https://img.shields.io/badge/status-deployed-D4AF37?style=flat-square)
+![status](https://img.shields.io/badge/status-deployed-E63946?style=flat-square)
 [**Live**](https://smart-risk-ai2.vercel.app)
 
 `Python` `XGBoost` `FastAPI` `React` `JWT`
@@ -330,7 +330,7 @@ ML-powered project risk prediction. Random Forest classifier behind FastAPI, JWT
 ### ⚙️ Workflow Automation Stack
 Built during my **BitApps internship (Apr – Oct 2026)**: a Docker-based stack with n8n workflows orchestrated through FastAPI, and Temporal + Restate for durable execution.
 
-![status](https://img.shields.io/badge/BitApps-internship%20build-2ea043?style=flat-square)
+![status](https://img.shields.io/badge/BitApps-internship%20build-FF7A00?style=flat-square)
 
 `n8n` `FastAPI` `Temporal` `Restate` `Docker`
 
@@ -388,8 +388,8 @@ Tournament-grade Chain Reaction bot on a 12×8 board using Iterative Deepening A
 
 | When | Role | What I did | Status |
 |:--|:--|:--|:--:|
-| **Apr 2026 → Oct 2026** | AI Engineer Intern, **BitApps** | Built workflow automation and agentic AI systems (n8n, FastAPI, Temporal, Restate) | ![completed](https://img.shields.io/badge/-completed-2ea043?style=flat-square) |
-| **2023 → 2027** | B.Tech CSE, **SRM IST Trichy** | Full Stack, AI/ML, algorithms and systems | ![final year](https://img.shields.io/badge/-final%20year-D4AF37?style=flat-square) |
+| **Apr 2026 → Oct 2026** | AI Engineer Intern, **BitApps** | Built workflow automation and agentic AI systems (n8n, FastAPI, Temporal, Restate) | ![completed](https://img.shields.io/badge/-completed-FF7A00?style=flat-square) |
+| **2023 → 2027** | B.Tech CSE, **SRM IST Trichy** | Full Stack, AI/ML, algorithms and systems | ![final year](https://img.shields.io/badge/-final%20year-E63946?style=flat-square) |
 
 > **Next checkpoint:** 🔍 *searching for the next hard problem in 2027.* Full Stack + AI roles welcome.
 
@@ -399,14 +399,14 @@ Tournament-grade Chain Reaction bot on a 12×8 board using Iterative Deepening A
 
 <div align="center">
 
-![IBM](https://img.shields.io/badge/IBM%20SkillsBuild-Getting%20Started%20with%20AI-0B1026?style=for-the-badge&logo=ibm&logoColor=FFD700)
-![Coursera](https://img.shields.io/badge/Coursera-PyTorch%20Image%20Segmentation-0B1026?style=for-the-badge&logo=coursera&logoColor=FFD700)
-![Coursera](https://img.shields.io/badge/Univ.%20of%20London-Algorithms%20%26%20Flowcharts-0B1026?style=for-the-badge&logo=coursera&logoColor=FFD700)
-![HackerRank](https://img.shields.io/badge/HackerRank-Problem%20Solving%20(Intermediate)-0B1026?style=for-the-badge&logo=hackerrank&logoColor=FFD700)
-![IIT Patna](https://img.shields.io/badge/IIT%20Patna-Critical%20Mass%20AI%20Bot%20Challenge-0B1026?style=for-the-badge&logoColor=FFD700)
-![MongoDB](https://img.shields.io/badge/MongoDB-12%20Micro--Certifications-0B1026?style=for-the-badge&logo=mongodb&logoColor=FFD700)
-![ServiceNow](https://img.shields.io/badge/ServiceNow-Micro--Certification-0B1026?style=for-the-badge&logo=servicenow&logoColor=FFD700)
-![Six Sigma](https://img.shields.io/badge/Anexas%20Europe-Lean%20Six%20Sigma%20Yellow%20Belt-0B1026?style=for-the-badge&logoColor=FFD700)
+![IBM](https://img.shields.io/badge/IBM%20SkillsBuild-Getting%20Started%20with%20AI-0D0D0D?style=for-the-badge&logo=ibm&logoColor=FF7A00)
+![Coursera](https://img.shields.io/badge/Coursera-PyTorch%20Image%20Segmentation-0D0D0D?style=for-the-badge&logo=coursera&logoColor=FF7A00)
+![Coursera](https://img.shields.io/badge/Univ.%20of%20London-Algorithms%20%26%20Flowcharts-0D0D0D?style=for-the-badge&logo=coursera&logoColor=FF7A00)
+![HackerRank](https://img.shields.io/badge/HackerRank-Problem%20Solving%20(Intermediate)-0D0D0D?style=for-the-badge&logo=hackerrank&logoColor=FFFFFF)
+![IIT Patna](https://img.shields.io/badge/IIT%20Patna-Critical%20Mass%20AI%20Bot%20Challenge-0D0D0D?style=for-the-badge&logoColor=FF7A00)
+![MongoDB](https://img.shields.io/badge/MongoDB-12%20Micro--Certifications-0D0D0D?style=for-the-badge&logo=mongodb&logoColor=FF7A00)
+![ServiceNow](https://img.shields.io/badge/ServiceNow-Micro--Certification-0D0D0D?style=for-the-badge&logo=servicenow&logoColor=FF7A00)
+![Six Sigma](https://img.shields.io/badge/Anexas%20Europe-Lean%20Six%20Sigma%20Yellow%20Belt-0D0D0D?style=for-the-badge&logoColor=FF7A00)
 
 </div>
 
@@ -416,21 +416,21 @@ Tournament-grade Chain Reaction bot on a 12×8 board using Iterative Deepening A
 
 <div align="center">
 
-<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Kocherlasuhith12&theme=transparent&hide_border=true&ring=D4AF37&fire=FF6EC7&currStreakNum=ffffff&currStreakLabel=FFD700&sideLabels=999999&dates=666666&sideNums=eeeeee&stroke=2D1B69&timezone=Asia%2FKolkata" width="49%" />
-<img alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kocherlasuhith12&theme=tokyonight" width="49%" />
+<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Kocherlasuhith12&theme=transparent&hide_border=true&ring=E63946&fire=FF7A00&currStreakNum=ffffff&currStreakLabel=FF7A00&sideLabels=999999&dates=666666&sideNums=eeeeee&stroke=0D0D0D&timezone=Asia%2FKolkata" width="49%" />
+<img alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kocherlasuhith12&theme=gruvbox" width="49%" />
 
 <br/><br/>
 
-<img alt="Contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=Kocherlasuhith12&bg_color=0B1026&color=FFD700&line=9D4EDD&point=FFD700&area=true&area_color=9D4EDD&hide_border=true&custom_title=2026%20in%20commits%20%E2%9C%A8" width="98%" />
+<img alt="Contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=Kocherlasuhith12&bg_color=0D0D0D&color=FF7A00&line=E63946&point=FFFFFF&area=true&area_color=E63946&hide_border=true&custom_title=2026%20in%20commits%20%E2%9C%A8" width="98%" />
 
 <br/><br/>
 
-<img alt="Contribution calendar" src="https://ghchart.rshah.org/D4AF37/Kocherlasuhith12" width="96%" />
+<img alt="Contribution calendar" src="https://ghchart.rshah.org/FF7A00/Kocherlasuhith12" width="96%" />
 
 <br/><br/>
 
-<img alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kocherlasuhith12&theme=tokyonight" width="49%" />
-<img alt="Repos per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kocherlasuhith12&theme=tokyonight" width="49%" />
+<img alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kocherlasuhith12&theme=gruvbox" width="49%" />
+<img alt="Repos per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kocherlasuhith12&theme=gruvbox" width="49%" />
 
 </div>
 
@@ -441,13 +441,13 @@ Tournament-grade Chain Reaction bot on a 12×8 board using Iterative Deepening A
 <div align="center">
 
 <a href="https://leetcode.com/u/kocherlasravan12/">
-  <img src="https://leetcard.jacoblin.cool/kocherlasravan12?theme=dark&font=JetBrains+Mono&ext=heatmap&border=0&radius=4&bgcolor=0B1026&border_color=D4AF37" height="175"/>
+  <img src="https://leetcard.jacoblin.cool/kocherlasravan12?theme=dark&font=JetBrains+Mono&ext=heatmap&border=0&radius=4&bgcolor=0D0D0D&border_color=E63946" height="175"/>
 </a>
 
 <br/><br/>
 
-![GitHub Followers](https://img.shields.io/github/followers/Kocherlasuhith12?label=GitHub%20Followers&style=for-the-badge&color=D4AF37&labelColor=2D1B69&logo=github&logoColor=white)
-![GitHub Stars](https://img.shields.io/github/stars/Kocherlasuhith12?label=Total%20Stars&style=for-the-badge&color=D4AF37&labelColor=2D1B69&logo=github&logoColor=white&affiliations=OWNER)
+![GitHub Followers](https://img.shields.io/github/followers/Kocherlasuhith12?label=GitHub%20Followers&style=for-the-badge&color=E63946&labelColor=0D0D0D&logo=github&logoColor=white)
+![GitHub Stars](https://img.shields.io/github/stars/Kocherlasuhith12?label=Total%20Stars&style=for-the-badge&color=E63946&labelColor=0D0D0D&logo=github&logoColor=white&affiliations=OWNER)
 
 </div>
 
@@ -459,10 +459,10 @@ Tournament-grade Chain Reaction bot on a 12×8 board using Iterative Deepening A
 
 > **Open to:** Full Stack + AI engineering roles · research collabs · projects worth building · problems nobody's solved cleanly yet.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-KKS_Suhith_Babu-2D1B69?style=for-the-badge&logo=linkedin&logoColor=FFD700)](https://linkedin.com/in/kocherlasuhith)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Grinding_DSA-2D1B69?style=for-the-badge&logo=leetcode&logoColor=FFD700)](https://leetcode.com/u/kocherlasravan12/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-Problem_Solver-2D1B69?style=for-the-badge&logo=hackerrank&logoColor=FFD700)](https://www.hackerrank.com/profile/kocherlasravan)
-[![Codolio](https://img.shields.io/badge/Codolio-Dev_Portfolio-2D1B69?style=for-the-badge&logo=code&logoColor=FFD700)](https://codolio.com/profile/Sravan26)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-KKS_Suhith_Babu-C1121F?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://linkedin.com/in/kocherlasuhith)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Grinding_DSA-C1121F?style=for-the-badge&logo=leetcode&logoColor=FFFFFF)](https://leetcode.com/u/kocherlasravan12/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-Problem_Solver-C1121F?style=for-the-badge&logo=hackerrank&logoColor=FFFFFF)](https://www.hackerrank.com/profile/kocherlasravan)
+[![Codolio](https://img.shields.io/badge/Codolio-Dev_Portfolio-C1121F?style=for-the-badge&logo=code&logoColor=FFFFFF)](https://codolio.com/profile/Sravan26)
 
 </div>
 
@@ -473,4 +473,4 @@ Tournament-grade Chain Reaction bot on a 12×8 board using Iterative Deepening A
 
 </div>
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:D4AF37,50:2D1B69,100:0B1026&height=140&section=footer&text=See%20you%20in%202027%20%E2%9C%A8&fontSize=24&fontColor=FFD700&fontAlignY=72&animation=twinkling)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:FF7A00,50:C1121F,100:0D0D0D&height=140&section=footer&text=See%20you%20in%202027%20%E2%9C%A8&fontSize=24&fontColor=FFFFFF&fontAlignY=72&animation=twinkling)
