@@ -1,7 +1,5 @@
 <div align="center">
  
-🖤 &nbsp; ❤️ &nbsp; 🧡 &nbsp; 🔥 &nbsp; 🧡 &nbsp; ❤️ &nbsp; 🖤
- 
 ![header](https://capsule-render.vercel.app/api?type=rounded&color=0:0D0D0D,50:C1121F,100:FF7A00&height=220&section=header&text=KKS%20Suhith%20Babu&fontSize=60&fontColor=ffffff&fontAlignY=42&desc=Full%20Stack%20%2B%20AI%20Engineer%20%E2%80%A2%20Backend%20Architect&descSize=18&descAlignY=68&descColor=FFFFFF&animation=fadeIn)
  
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&pause=1400&color=FF7A00&center=true&vCenter=true&width=820&height=40&lines=Full+Stack+%2B+AI+Engineer.+Backend-leaning.;%E2%9C%94+Completed%3A+AI+Engineer+Intern+%40+BitApps+(Apr+%E2%80%93+Oct+2026);Shipped+ResolveHub+%E2%80%94+multi-tenant+ITSM%2C+live+in+production.;Building+TradeIQ+%E2%80%94+AI-native+B2B+commerce.;Rebuilding+ClinicalMind+as+a+LangGraph+multi-agent+system.;Fewer+demos%2C+more+production.;One+rule%3A+ship+it%2C+don%27t+theorise+it.)](https://git.io/typing-svg)
